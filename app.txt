@@ -1,3 +1,4 @@
 This line was written in master branch.
 This line was written in conflict-demo branch.
 Change made from GitHub
+This change was made by Developer A.
